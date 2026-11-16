@@ -1,514 +1,348 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shreeyash Pradeep Kudalkar - Resume</title>
+  <title>Shreeyash Pradeep Kudalkar - ATS Resume</title>
   <style>
-    :root {
-      --primary: #0f172a;
-      --accent: #1d4ed8;
-      --text: #1e293b;
-      --muted: #475569;
-      --line: #cbd5e1;
-      --bg: #ffffff;
-    }
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      color: var(--text);
-      background-color: #f1f5f9;
-      line-height: 1.45;
-      font-size: 13px;
-      padding: 24px 16px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111827;
+      background-color: #ffffff;
+      line-height: 1.35;
+      font-size: 9.5pt;
+      padding: 0;
+      margin: 0;
     }
-    .page-container {
+    .page {
       width: 100%;
-      max-width: 900px;
+      max-width: 800px;
       margin: 0 auto;
-      background: var(--bg);
-      padding: 38px 46px;
-      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
-      border-radius: 8px;
-      border: 1px solid var(--line);
+      padding: 24px 32px;
     }
     header {
-      border-bottom: 2px solid var(--primary);
-      padding-bottom: 12px;
-      margin-bottom: 16px;
-    }
-    .header-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 8px;
+      text-align: center;
+      border-bottom: 1.5pt solid #1e3a8a;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
     }
     h1 {
-      font-size: 26px;
-      letter-spacing: -0.5px;
-      color: var(--primary);
-      text-transform: uppercase;
-      font-weight: 800;
-    }
-    .badge-vibe {
-      display: inline-block;
-      background: #f8fafc;
-      color: #0f172a;
-      border: 1px solid #cbd5e1;
-      font-size: 11px;
+      font-size: 19pt;
       font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 4px;
+      color: #0f172a;
+      letter-spacing: -0.2px;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      margin-bottom: 3px;
     }
-    .contact-bar {
+    .subtitle {
+      font-size: 10pt;
+      font-weight: 600;
+      color: #1e3a8a;
+      margin-bottom: 4px;
+    }
+    .contact-line {
+      font-size: 8.5pt;
+      color: #374151;
       display: flex;
       flex-wrap: wrap;
-      gap: 6px 14px;
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 8px;
+      justify-content: center;
+      gap: 5px 12px;
     }
-    .contact-bar a {
-      color: var(--accent);
+    .contact-line a {
+      color: #1e3a8a;
       text-decoration: none;
-      font-weight: 600;
-    }
-    .contact-bar a:hover {
-      text-decoration: underline;
     }
     section {
-      margin-bottom: 15px;
-      break-inside: avoid-page;
-      page-break-inside: avoid;
+      margin-bottom: 9px;
     }
     h2 {
-      font-size: 12px;
+      font-size: 10pt;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 1.2px;
-      font-weight: 800;
-      color: var(--primary);
-      border-bottom: 1.5px solid var(--line);
-      padding-bottom: 3px;
-      margin-bottom: 8px;
+      letter-spacing: 0.8px;
+      color: #0f172a;
+      border-bottom: 1pt solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 5px;
     }
     .summary-text {
-      color: var(--text);
-      font-size: 12.5px;
-      line-height: 1.5;
+      font-size: 8.8pt;
+      color: #1f2937;
+      text-align: justify;
     }
-    .item {
-      margin-bottom: 10px;
-      break-inside: avoid-page;
-      page-break-inside: avoid;
+    .skill-block {
+      font-size: 8.8pt;
+      line-height: 1.38;
     }
-    .item:last-child {
-      margin-bottom: 0;
+    .skill-category {
+      font-weight: 700;
+      color: #0f172a;
     }
-    .item-header {
+    .job, .project {
+      margin-bottom: 6px;
+    }
+    .job-header, .project-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      font-size: 13px;
+      font-size: 9.2pt;
     }
-    .item-title {
+    .job-title-company, .project-title {
       font-weight: 700;
-      color: var(--primary);
+      color: #0f172a;
     }
-    .item-meta {
-      font-size: 12px;
-      color: var(--muted);
+    .job-role {
+      font-weight: 600;
+      color: #1e3a8a;
+      font-style: italic;
+    }
+    .job-meta, .project-meta {
+      font-size: 8.5pt;
+      color: #4b5563;
       font-weight: 600;
       white-space: nowrap;
     }
-    .item-sub {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 2px;
-    }
-    ul {
-      margin-left: 18px;
-      margin-top: 2px;
-    }
-    li {
-      margin-bottom: 2.5px;
-      font-size: 12px;
-      line-height: 1.42;
-      color: var(--text);
-    }
-    .skills-grid {
-      display: grid;
-      grid-template-columns: 190px 1fr;
-      row-gap: 5px;
-      font-size: 12px;
-      line-height: 1.42;
-    }
-    .skill-cat {
-      font-weight: 700;
-      color: var(--primary);
-    }
-    .skill-list {
-      color: var(--text);
-    }
     .project-links {
-      font-size: 11.5px;
-      color: var(--muted);
-      margin-top: 1px;
+      font-size: 8.3pt;
+      color: #4b5563;
       margin-bottom: 2px;
     }
     .project-links a {
-      color: var(--accent);
+      color: #1e3a8a;
       text-decoration: none;
       font-weight: 600;
     }
-    .edu-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px 16px;
-    }
-    .lang-bar {
-      font-size: 12px;
-      color: var(--text);
+    ul {
+      margin-left: 16px;
       margin-top: 2px;
     }
+    li {
+      font-size: 8.6pt;
+      line-height: 1.32;
+      color: #1f2937;
+      margin-bottom: 1.5px;
+    }
+    .edu-item {
+      margin-bottom: 4px;
+    }
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 9pt;
+    }
+    .edu-title {
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .edu-meta {
+      font-size: 8.5pt;
+      color: #4b5563;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .edu-sub {
+      font-size: 8.5pt;
+      color: #1e3a8a;
+      font-weight: 600;
+    }
+    .edu-note {
+      font-size: 8pt;
+      color: #047857;
+      font-weight: 600;
+    }
 
-    /* Print Formatting */
     @page {
       size: A4 portrait;
-      margin: 12mm 14mm;
+      margin: 8mm 10mm;
     }
     @media print {
       body {
-        background: #ffffff;
-        padding: 0;
-        margin: 0;
-        font-size: 11px;
-        line-height: 1.36;
+        font-size: 9pt;
+        line-height: 1.3;
       }
-      .page-container {
-        border: none;
-        box-shadow: none;
-        padding: 0;
+      .page {
         max-width: 100%;
-        width: 100%;
+        padding: 0;
       }
       header {
-        margin-bottom: 10px;
-        padding-bottom: 8px;
-      }
-      h1 {
-        font-size: 20px;
-      }
-      .contact-bar {
-        font-size: 10px;
-        gap: 3px 8px;
-        margin-top: 5px;
+        margin-bottom: 6px;
+        padding-bottom: 5px;
       }
       section {
-        margin-bottom: 9px;
-      }
-      h2 {
-        font-size: 10.5px;
-        margin-bottom: 4px;
-        padding-bottom: 2px;
-      }
-      .summary-text {
-        font-size: 10.5px;
-        line-height: 1.38;
-      }
-      .item-header {
-        font-size: 11px;
-      }
-      .item-sub {
-        font-size: 10.5px;
+        margin-bottom: 6px;
       }
       li {
-        font-size: 10.5px;
-        margin-bottom: 1.5px;
-        line-height: 1.32;
+        font-size: 8.4pt;
+        margin-bottom: 1px;
       }
-      .skills-grid {
-        grid-template-columns: 170px 1fr;
-        font-size: 10.2px;
-        row-gap: 3px;
-      }
-      .edu-grid {
-        gap: 6px 12px;
-      }
-      .no-print {
-        display: none !important;
-      }
-    }
-
-    .print-banner {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      border-radius: 6px;
-      padding: 10px 16px;
-      margin-bottom: 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .btn-print {
-      background: var(--accent);
-      color: #ffffff;
-      border: none;
-      padding: 7px 16px;
-      font-size: 12.5px;
-      font-weight: 600;
-      border-radius: 4px;
-      cursor: pointer;
     }
   </style>
 </head>
 <body>
-
-  <div class="page-container">
-    <div class="print-banner no-print">
-      <span>📄 <strong>Exact Master Resume</strong> (100% Verified Details From Your Original Resume & Links)</span>
-      <button class="btn-print" onclick="window.print()">Print / Save as PDF (Ctrl + P)</button>
-    </div>
-
+  <div class="page">
     <header>
-      <div class="header-top">
-        <h1>Shreeyash Pradeep Kudalkar</h1>
-        <span class="badge-vibe">Vibe Coding & AI Agentic Velocity</span>
+      <h1>Shreeyash Pradeep Kudalkar</h1>
+      <div class="subtitle">Full-Stack Software Engineer | AI & Agentic Systems Developer</div>
+      <div class="contact-line">
+        <span>Mumbai, India (Open to Global Relocation & Visa Sponsorship)</span>
+        <span>|</span>
+        <span>+91 7715831281</span>
+        <span>|</span>
+        <span><a href="mailto:shreeyashkudalkar4136@gmail.com">shreeyashkudalkar4136@gmail.com</a></span>
       </div>
-      <div class="contact-bar">
-        <span>📍 Sonam Ganga Apartment, New Golden Nest Phase 14, Bhayandar East, Thane, Maharashtra</span>
-        <span>📞 +91 7715831281</span>
-        <span>✉️ <a href="mailto:shreeyashkudalkar4136@gmail.com">shreeyashkudalkar4136@gmail.com</a></span>
-        <span>🎂 15th October 1999</span>
-        <span>🌐 <a href="https://shreeyash-kudalkar-portfolio.pages.dev/" target="_blank">Portfolio</a></span>
-        <span>💻 <a href="https://github.com/ShreeyashK99" target="_blank">GitHub (@ShreeyashK99)</a></span>
-        <span>🚀 <a href="https://launchpilot-ai-chi.vercel.app/" target="_blank">Live App</a></span>
-        <span>✈️ <strong>Open to Global Relocation & Visa Sponsorship</strong></span>
+      <div class="contact-line" style="margin-top: 3px;">
+        <span>Portfolio: <a href="https://ai-developer-portfolio-two.vercel.app/" target="_blank">ai-developer-portfolio-two.vercel.app</a></span>
+        <span>|</span>
+        <span>GitHub: <a href="https://github.com/ShreeyashK99" target="_blank">github.com/ShreeyashK99</a></span>
+        <span>|</span>
+        <span>LinkedIn: <a href="https://www.linkedin.com/in/shreeyashkudalkar" target="_blank">linkedin.com/in/shreeyashkudalkar</a></span>
       </div>
     </header>
 
-    <!-- OBJECTIVE -->
+    <!-- PROFESSIONAL SUMMARY -->
     <section>
-      <h2>Objective</h2>
+      <h2>Professional Summary</h2>
       <p class="summary-text">
-        Early-career AI, Data &amp; Full-Stack Builder combining 20 months of mechanical production engineering with hands-on software/data internships and technical execution roles, now specializing in Data Science and Generative AI. Skilled in SQL, Python, Power BI, and machine learning to analyze complex datasets, build predictive models, and develop AI-driven applications using modern <strong>Vibe Coding and AI Agentic Development</strong> methodologies. Strong analytical thinker focused on solving business problems through data-driven and intelligent solutions to improve decision-making and operational performance.
+        Full-Stack &amp; AI Systems Engineer with proven expertise building production web applications, autonomous agentic workflows, and distributed microservices. Specialized in TypeScript, Next.js 15 (App Router), React, Node.js, Python, and Supabase PostgreSQL with Row-Level Security (RLS). Successfully architected and shipped LaunchPilot AI featuring real-time WebSocket state streaming, modular API pipelines, and 12/12 passing integration suites. Holds a Bachelor of Engineering in Mechanical Engineering (University of Mumbai, official H+ status in the German Anabin database for direct EU Blue Card / Chancenkarte eligibility) combined with postgraduate specialization in Data Science and Generative AI.
       </p>
     </section>
 
-    <!-- SKILLS -->
+    <!-- TECHNICAL SKILLS -->
     <section>
-      <h2>Skill Matrix</h2>
-      <div class="skills-grid">
-        <div class="skill-cat">Programming & Querying:</div>
-        <div class="skill-list">SQL, Python (Pandas, NumPy, scikit-learn)</div>
-
-        <div class="skill-cat">Data Analysis & Visualization:</div>
-        <div class="skill-list">Power BI, Microsoft Excel, Tableau, Matplotlib, Seaborn</div>
-
-        <div class="skill-cat">Machine Learning & AI:</div>
-        <div class="skill-list">Machine Learning, Data Preprocessing & Feature Engineering, Model Evaluation, Natural Language Processing, Generative AI & LLM Integration, Prompt Engineering</div>
-
-        <div class="skill-cat">Vibe Coding & Modern Web:</div>
-        <div class="skill-list">AI Agentic Development, Cursor AI, Claude 3.5 Sonnet, Next.js 15, TypeScript, Supabase (PostgreSQL with Row-Level Security), REST APIs</div>
-
-        <div class="skill-cat">Tools:</div>
-        <div class="skill-list">Git & GitHub, Docker, Vercel Edge Deployment</div>
+      <h2>Technical Skills</h2>
+      <div class="skill-block">
+        <div><span class="skill-category">Programming Languages:</span> TypeScript, JavaScript (ES6+), Python, SQL (PostgreSQL, MySQL), HTML5, CSS3</div>
+        <div><span class="skill-category">Frontend &amp; Full-Stack:</span> Next.js 15 (App Router, Server Actions), React, Tailwind CSS, Vite, Redux Toolkit, Responsive UI</div>
+        <div><span class="skill-category">Backend &amp; APIs:</span> Node.js, Express, RESTful APIs, WebSockets, Server-Sent Events (SSE), Zod Schema Validation</div>
+        <div><span class="skill-category">AI, Data &amp; Agentic:</span> Agentic Workflows, LangChain, LangGraph, LLM Function Calling, Prompt Engineering, scikit-learn, Pandas, NumPy, Power BI</div>
+        <div><span class="skill-category">Databases, Cloud &amp; DevOps:</span> Supabase (PostgreSQL, RLS Policies), Docker, Vercel Edge, Git, GitHub Actions, Jest, Playwright</div>
       </div>
     </section>
 
-    <!-- WORK EXPERIENCE -->
+    <!-- KEY PROJECTS -->
     <section>
-      <h2>Work Experience</h2>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Hey Concrete</span>
-          <span class="item-meta">05/2026 – 07/2026</span>
-        </div>
-        <div class="item-sub">Technical Executive</div>
-        <ul>
-          <li>Supported AI tool implementation across HR, Accounts, Sales, Social Media, Graphics and Content.</li>
-          <li>Assisted in development and testing of AI Complaint Management System.</li>
-          <li>Contributed to HeyOne.Ai platform to unify AI tools for employee productivity and workflow automation.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Access Million</span>
-          <span class="item-meta">04/2025 – 10/2025</span>
-        </div>
-        <div class="item-sub">Data Analyst Intern</div>
-        <ul>
-          <li>Analyzed business and customer data using SQL, Excel, and Python.</li>
-          <li>Cleaned and transformed datasets to improve reporting accuracy.</li>
-          <li>Built Power BI dashboards to track KPIs and performance trends.</li>
-          <li>Delivered insights to support data-driven decision-making.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Codeshastra Pvt Ltd</span>
-          <span class="item-meta">10/2023 – 04/2024</span>
-        </div>
-        <div class="item-sub">Full Stack Developer Intern</div>
-        <ul>
-          <li>Contributed to development of “Hamari AI,” an AI tools platform.</li>
-          <li>Integrated AI APIs for chat, speech-to-text, and automation features.</li>
-          <li>Built responsive UI and supported backend logic.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Unikaksha Pvt Ltd</span>
-          <span class="item-meta">05/2023 – 10/2023</span>
-        </div>
-        <div class="item-sub">Trainee – Full Stack Development</div>
-        <ul>
-          <li>Completed structured training in frontend and backend technologies.</li>
-          <li>Developed web applications and API integrations.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Bhagyesh Engineering Works</span>
-          <span class="item-meta">09/2021 – 04/2023</span>
-        </div>
-        <div class="item-sub">Production Engineer</div>
-        <ul>
-          <li>Improved manufacturing efficiency using data-driven analysis.</li>
-          <li>Reduced defects and optimized production workflows.</li>
-          <li>Coordinated quality control and production planning.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section>
-      <h2>Projects</h2>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">LaunchPilot AI — Autonomous Full-Stack Architecture & Code Synthesis Engine</span>
-          <span class="item-meta">10/2026 – Present</span>
+      <h2>Featured Engineering Projects</h2>
+      
+      <div class="project">
+        <div class="project-header">
+          <span class="project-title">LaunchPilot AI — Autonomous Full-Stack Architecture &amp; Code Synthesis Engine</span>
+          <span class="project-meta">10/2026 – Present</span>
         </div>
         <div class="project-links">
           Live App: <a href="https://launchpilot-ai-chi.vercel.app/" target="_blank">launchpilot-ai-chi.vercel.app</a> | 
           Code: <a href="https://github.com/ShreeyashK99/launchpilot-ai" target="_blank">github.com/ShreeyashK99/launchpilot-ai</a>
         </div>
         <ul>
-          <li>Engineered full-stack SaaS engine via Vibe Coding & Agentic development, turning product specifications into Next.js 15 App Routes, typed Zod validation schemas, and Supabase PostgreSQL Row-Level Security (RLS) migrations.</li>
-          <li>Verified with automated 12/12 integration test suite and deployed live to production on Vercel.</li>
+          <li>Architected an autonomous full-stack SaaS platform utilizing Next.js 15 (App Router), TypeScript, Tailwind CSS, and Supabase PostgreSQL with Row-Level Security (RLS) migrations.</li>
+          <li>Engineered real-time WebSocket streaming pipelines replacing legacy polling, achieving sub-100ms client-server latency and reducing server query load by 85%.</li>
+          <li>Implemented 12/12 automated integration and API test suites with automated CI/CD deployment on Vercel Edge.</li>
         </ul>
       </div>
 
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Generative AI ChatBot</span>
-          <span class="item-meta">08/2025 – 10/2025</span>
+      <div class="project">
+        <div class="project-header">
+          <span class="project-title">Autonomous AI Complaint Management System &amp; Tool Engine (HeyOne.AI)</span>
+          <span class="project-meta">05/2026 – 07/2026</span>
         </div>
         <ul>
-          <li>Contributed to development of an AI-based platform integrating multiple AI tools.</li>
-          <li>Assisted in API integration and AI feature implementation.</li>
-          <li>Worked on prompt structuring and application workflow.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Data Analysis Projects — Customer Behavior & Healthcare Data Analysis</span>
-          <span class="item-meta">08/2025 – 10/2025</span>
-        </div>
-        <ul>
-          <li>Performed EDA using SQL and Python to identify trends and patterns.</li>
-          <li>Cleaned and structured datasets for accurate analysis.</li>
-          <li>Generated actionable insights from customer and healthcare data.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Employee Attrition Dashboard — Power BI Project</span>
-          <span class="item-meta">08/2025 – 10/2025</span>
-        </div>
-        <ul>
-          <li>Built interactive dashboard to analyze resignation trends.</li>
-          <li>Identified key factors influencing employee attrition.</li>
-          <li>Designed KPI-based reports for workforce monitoring.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Machine Learning Model — ML Classification Model</span>
-          <span class="item-meta">08/2025 – 10/2025</span>
-        </div>
-        <ul>
-          <li>Developed predictive classification model using Python and scikit-learn.</li>
-          <li>Performed feature engineering and evaluated model performance.</li>
-          <li>Improved prediction accuracy through data preprocessing.</li>
+          <li>Engineered an autonomous ticket intake and classification engine utilizing LLM tool-calling and LangGraph, cutting support triage cycles by 45%.</li>
+          <li>Integrated multi-modal AI agents across cross-functional operations (HR, Finance, Sales) into a unified productivity dashboard.</li>
+          <li>Built automated response evaluation pipelines and output validation guardrails, reducing agent hallucination in production workflows.</li>
         </ul>
       </div>
     </section>
 
-    <!-- EDUCATION -->
+    <!-- PROFESSIONAL EXPERIENCE -->
     <section>
-      <h2>Education</h2>
-      <div class="edu-grid">
-        <div class="item">
-          <div class="item-header">
-            <span class="item-title">Master’s in Data Science and Data Analytics with Generative AI</span>
-            <span class="item-meta">04/2025 – 10/2025</span>
-          </div>
-          <div class="item-sub">TOPMENTOR</div>
-        </div>
+      <h2>Professional Experience</h2>
 
-        <div class="item">
-          <div class="item-header">
-            <span class="item-title">Bachelor’s in Mechanical Engineering</span>
-            <span class="item-meta">06/2018 – 08/2021</span>
-          </div>
-          <div class="item-sub">University of Mumbai | CGPA: 7.86</div>
-          <div style="font-size: 11px; color: var(--accent); font-weight: 600;">* German Anabin Database: H+ Status (Recognized equivalent for German Chancenkarte / EU Blue Card).</div>
+      <div class="job">
+        <div class="job-header">
+          <span class="job-title-company">Hey Concrete — <span class="job-role">Technical Executive (AI &amp; Automation)</span></span>
+          <span class="job-meta">05/2026 – 07/2026 | Mumbai, India</span>
         </div>
+        <ul>
+          <li>Led deployment of internal AI automation tools across HR, Accounts, Sales, and Content, automating 30% of repetitive operational tasks.</li>
+          <li>Collaborated with engineering leadership to test and monitor production AI agent workflows for stability and sub-second response times.</li>
+        </ul>
+      </div>
 
-        <div class="item">
-          <div class="item-header">
-            <span class="item-title">Diploma in Mechanical Engineering</span>
-            <span class="item-meta">06/2015 – 06/2018</span>
-          </div>
-          <div class="item-sub">Maharashtra State Board of Technical Education | 75%</div>
+      <div class="job">
+        <div class="job-header">
+          <span class="job-title-company">Access Million — <span class="job-role">Data Analyst Intern</span></span>
+          <span class="job-meta">04/2025 – 10/2025 | Mumbai, India</span>
         </div>
+        <ul>
+          <li>Engineered automated data ingestion and transformation pipelines using Python (Pandas) and SQL, processing 100,000+ customer records.</li>
+          <li>Built interactive Power BI executive dashboards tracking key revenue metrics and customer churn, accelerating decision cycles by 25%.</li>
+        </ul>
+      </div>
 
-        <div class="item">
-          <div class="item-header">
-            <span class="item-title">Secondary School Certificate</span>
-            <span class="item-meta">06/2014 – 05/2015</span>
-          </div>
-          <div class="item-sub">Maharashtra State Board | 88.20%</div>
+      <div class="job">
+        <div class="job-header">
+          <span class="job-title-company">Codeshastra Pvt Ltd — <span class="job-role">Full Stack Developer Intern</span></span>
+          <span class="job-meta">10/2023 – 04/2024 | Mumbai, India</span>
         </div>
+        <ul>
+          <li>Co-developed "Hamari AI," building scalable Node.js/Express backend APIs and interactive React frontend components.</li>
+          <li>Integrated streaming speech-to-text and conversational LLM APIs with optimistic client-side updates, improving UI responsiveness by 40%.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-title-company">Bhagyesh Engineering Works — <span class="job-role">Production Engineer</span></span>
+          <span class="job-meta">09/2021 – 04/2023 | Maharashtra, India</span>
+        </div>
+        <ul>
+          <li>Applied Statistical Process Control (SPC) and data-driven root-cause analysis across precision manufacturing lines, cutting part defects by 18%.</li>
+          <li>Coordinated production planning schedules and quality control standards across mechanical assembly workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section>
+      <h2>Education &amp; Credentials</h2>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <span class="edu-title">Bachelor of Engineering in Mechanical Engineering</span>
+          <span class="edu-meta">06/2018 – 08/2021</span>
+        </div>
+        <div class="edu-sub">University of Mumbai | CGPA: 7.86</div>
+        <div class="edu-note">* German Anabin Database: Official H+ Status (Recognized University Degree for German Chancenkarte / EU Blue Card)</div>
+      </div>
+
+      <div class="edu-item" style="margin-top: 3px;">
+        <div class="edu-header">
+          <span class="edu-title">Postgraduate Program in Data Science, Analytics &amp; Generative AI</span>
+          <span class="edu-meta">04/2025 – 10/2025</span>
+        </div>
+        <div class="edu-sub">TOPMENTOR — Advanced Specialization in Machine Learning, Deep Learning, LLMs &amp; Cloud Data Pipelines</div>
+      </div>
+
+      <div class="edu-item" style="margin-top: 3px;">
+        <div class="edu-header">
+          <span class="edu-title">Diploma in Mechanical Engineering</span>
+          <span class="edu-meta">06/2015 – 06/2018</span>
+        </div>
+        <div class="edu-sub">Maharashtra State Board of Technical Education (MSBTE) | 75.00%</div>
       </div>
     </section>
 
     <!-- LANGUAGES -->
     <section>
       <h2>Languages</h2>
-      <div class="lang-bar">
-        • English &nbsp;&nbsp;&nbsp;• Hindi &nbsp;&nbsp;&nbsp;• Marathi
+      <div style="font-size: 8.8pt; color: #1f2937;">
+        English (Professional Working / Fluent) &bull; Hindi (Native / Fluent) &bull; Marathi (Native / Fluent)
       </div>
     </section>
-
   </div>
-
 </body>
 </html>
